@@ -1,0 +1,4 @@
+Hello! Welcome to Node.js File System Module.
+This is synchronous File reading.
+
+Date & Time: 7/4/2026, 11:40:08 PM
